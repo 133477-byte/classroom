@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- Background circle -->
+  <circle cx="128" cy="128" r="120" fill="#4A90E2" opacity="0.95"/>
+  
+  <!-- Presentation screen -->
+  <rect x="60" y="70" width="136" height="90" rx="4" fill="#FFFFFF" stroke="#2D5A8C" stroke-width="3"/>
+  
+  <!-- Screen content - chart/presentation lines -->
+  <line x1="80" y1="130" x2="100" y2="110" stroke="#4A90E2" stroke-width="3" stroke-linecap="round"/>
+  <line x1="100" y1="110" x2="120" y2="120" stroke="#4A90E2" stroke-width="3" stroke-linecap="round"/>
+  <line x1="120" y1="120" x2="140" y2="95" stroke="#4A90E2" stroke-width="3" stroke-linecap="round"/>
+  <line x1="140" y1="95" x2="160" y2="105" stroke="#4A90E2" stroke-width="3" stroke-linecap="round"/>
+  <line x1="160" y1="105" x2="176" y1="90" stroke="#4A90E2" stroke-width="3" stroke-linecap="round"/>
+  
+  <!-- Screen stand -->
+  <rect x="120" y="160" width="16" height="25" rx="2" fill="#2D5A8C"/>
+  <rect x="100" y="183" width="56" height="8" rx="3" fill="#2D5A8C"/>
+  
+  <!-- Pen/pointer icon -->
+  <g transform="translate(175, 145) rotate(-45)">
+    <rect x="0" y="0" width="30" height="8" rx="2" fill="#FF6B6B"/>
+    <polygon points="30,4 38,0 38,8" fill="#CC5555"/>
+  </g>
+  
+  <!-- OS badge -->
+  <circle cx="200" cy="70" r="24" fill="#FFFFFF" stroke="#2D5A8C" stroke-width="2"/>
+  <text x="200" y="78" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#2D5A8C" text-anchor="middle">OS</text>
+</svg>
